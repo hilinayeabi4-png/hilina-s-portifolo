@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hilina Yeabi | Student Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#07111f;color:#eaf2ff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;left:0;width:100%;z-index:10;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;background:rgba(7,17,31,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.logo{font-size:1.2rem;font-weight:800;letter-spacing:1px} .logo span{color:#b78cff}
+.navlinks{display:flex;gap:26px} .navlinks a{font-size:.9rem;color:#b8c8dc;transition:.3s} .navlinks a:hover{color:#b78cff}
+.hero{min-height:100vh;padding:150px 7% 90px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#07111f 0%,#0d2138 55%,#07111f 100%)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(4px);opacity:.35}
+.hero:before{width:360px;height:360px;background:#b78cff;right:-130px;top:90px}
+.hero:after{width:260px;height:260px;background:#55d6be;left:-100px;bottom:-100px}
+.hero-content{max-width:760px;position:relative;z-index:1}
+.badge{display:inline-block;padding:8px 14px;border:1px solid #b78cff;border-radius:50px;color:#b78cff;font-size:.8rem;font-weight:700;letter-spacing:1.5px;margin-bottom:25px;background:rgba(255,255,255,.03)}
+h1{font-size:clamp(3rem,8vw,6.5rem);line-height:.95;letter-spacing:-4px;margin-bottom:25px}
+h1 span{color:#b78cff;text-shadow:0 0 35px #b78cff55}
+.hero p{max-width:650px;color:#b8c8dc;font-size:1.08rem;margin-bottom:35px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:13px 21px;border-radius:10px;font-weight:700;transition:.3s}
+.primary{background:#b78cff;color:#07111f;box-shadow:0 10px 35px #b78cff33}
+.primary:hover{transform:translateY(-3px);box-shadow:0 15px 40px #b78cff55}
+.secondary{border:1px solid #29415d;color:#dce9f7} .secondary:hover{border-color:#b78cff;color:#b78cff}
+section{padding:100px 7%}
+.section-title{font-size:2.5rem;margin-bottom:12px} .section-title span{color:#b78cff}
+.section-sub{color:#91a5bb;max-width:650px;margin-bottom:42px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{padding:30px;border:1px solid #1d334d;border-radius:20px;background:linear-gradient(145deg,#0c1b2c,#0a1625);transition:.35s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,#b78cff,#55d6be);transform:scaleX(0);transform-origin:left;transition:.35s}
+.card:hover{transform:translateY(-8px);border-color:#31506f;box-shadow:0 20px 50px rgba(0,0,0,.28)} .card:hover:before{transform:scaleX(1)}
+.icon{font-size:2rem;margin-bottom:18px} .card h3{margin-bottom:10px} .card p{color:#91a5bb}
+.about{background:#091827}
+.profile{display:grid;grid-template-columns:1fr 1.2fr;gap:45px;align-items:center}
+.profile-box{min-height:300px;border-radius:28px;border:1px solid #29415d;background:radial-gradient(circle at center,#b78cff22,transparent 55%),#0b1a2b;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.profile-box .symbol{font-size:7rem;filter:drop-shadow(0 0 25px #b78cff66)}
+.info{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:25px}
+.info div{padding:18px;border-radius:14px;background:#0c1b2c;border:1px solid #1d334d}
+.info small{display:block;color:#7289a1;margin-bottom:5px} .info strong{color:#edf5ff}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.skill{padding:10px 16px;border-radius:50px;background:#b78cff15;border:1px solid #b78cff66;color:#b78cff;font-weight:700}
+.contact{text-align:center;background:linear-gradient(180deg,#07111f,#0d1f33)}
+.contact-box{max-width:760px;margin:auto;padding:45px;border:1px solid #29415d;border-radius:25px;background:#0b1a2b}
+footer{padding:28px 7%;text-align:center;color:#71879e;border-top:1px solid #162b40;font-size:.9rem}
+@media(max-width:800px){.navlinks{gap:12px}.navlinks a{font-size:.75rem}.grid,.profile{grid-template-columns:1fr}h1{letter-spacing:-2px}section{padding:75px 6%}.hero{padding-left:6%;padding-right:6%}}
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#home">Hilina<span>.</span></a>
+<div class="navlinks">
+<a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<div class="hero-content">
+<div class="badge">STUDENT PORTFOLIO • GRADE 11A</div>
+<h1>Hello, I'm <span>Hilina Yeabi</span></h1>
+<p>Welcome to my personal portfolio. Music is one of the things I enjoy most, and I love using it to relax, feel inspired, and enjoy my free time.</p>
+<div class="buttons"><a class="btn primary" href="#about">Explore Portfolio</a><a class="btn secondary" href="#contact">Get In Touch</a></div>
+</div>
+</header>
+
+<section id="about">
+<div class="profile">
+<div class="profile-box"><div class="symbol">♫</div></div>
+<div>
+<div class="badge">ABOUT ME</div>
+<h2 class="section-title">A student with <span>curiosity.</span></h2>
+<p class="section-sub">I am a Grade 11A student at Kings. I enjoy learning new things, developing my abilities, and spending time on activities that inspire me.</p>
+<div class="info">
+<div><small>NAME</small><strong>Hilina Yeabi</strong></div>
+<div><small>GRADE</small><strong>11A</strong></div>
+<div><small>SCHOOL</small><strong>Kings</strong></div>
+<div><small>MAIN SKILL</small><strong>Listening Music</strong></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about" id="education">
+<div class="badge">MY JOURNEY</div>
+<h2 class="section-title">Education & <span>Interests</span></h2>
+<p class="section-sub">A simple look at my school life and the interests that make my learning experience more enjoyable.</p>
+<div class="grid">
+<div class="card"><div class="icon">🎓</div><h3>Kings</h3><p>Currently studying in Grade 11A, building knowledge through schoolwork, projects, and new experiences.</p></div>
+<div class="card"><div class="icon">♫</div><h3>Listening Music</h3><p>This is one of the activities I enjoy most. It helps me express myself and continue improving.</p></div>
+<div class="card"><div class="icon">✦</div><h3>Future Goals</h3><p>Keep learning, grow my skills, and use creativity and dedication to achieve my future goals.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="badge">WHAT I ENJOY</div>
+<h2 class="section-title">My <span>Skills</span></h2>
+<p class="section-sub">The interests and abilities I am developing as a student.</p>
+<div class="skills">
+<div class="skill">Listening Music</div><div class="skill">Creativity</div><div class="skill">Learning</div><div class="skill">Communication</div><div class="skill">Time Management</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="contact-box">
+<div class="badge">CONTACT</div>
+<h2 class="section-title">Let's <span>Connect.</span></h2>
+<p class="section-sub" style="margin:0 auto 25px">Thank you for visiting my portfolio. I am always happy to learn, share ideas, and connect with others.</p>
+<a class="btn primary" href="#home">Back To Home</a>
+</div>
+</section>
+
+<footer>© 2026 Hilina Yeabi • Grade 11A • Kings</footer>
+</body>
+</html>
